@@ -1,0 +1,8 @@
+{
+  "name": "st-netease",
+  "version": "1.0.0",
+  "description": "SillyTavern 网易云听歌中转插件（扫码登录、歌单、喜欢、搜索、播放）",
+  "main": "index.mjs",
+  "type": "module",
+  "license": "MIT"
+}
